@@ -12,7 +12,7 @@ This project applies **Principal Component Analysis (PCA)** and supervised **mac
 
 | File | Description |
 |---|---|
-| `Raisin_PCA_Classification.ipynb` | Google Colab notebook with all the code and outputs |
+| `INSE_6220_Final_Project.ipynb` | Google Colab notebook with all the code and outputs |
 | `Project Report.pdf` | Final report (IEEE two-column format, 9 pages) |
 
 ## Dataset
